@@ -1,20 +1,25 @@
+// src/data/rooms.js
+import img1 from "../assets/img3.jpeg";
+import img2 from "../assets/img4.jpeg";
+import img3 from "../assets/img6.jpeg";
+
 const rooms = [
   {
-    slug: "deluxe-room",
     name: "Deluxe Room",
-    price: 2499,
-    image: "https://i.imgur.com/2nCt3Sbl.jpg",
-    tourImage: "https://pannellum.org/images/alma.jpg",
-    description: "Spacious deluxe room with modern amenities."
+    type: "Luxury Stay",
+    description: "Spacious room with king-size bed, modern amenities, and stunning views.",
+    price: 3500,
+    slug: "deluxe-room",
+    images: [img1, img2, img3] // ✅ Add multiple images per room
   },
   {
-    slug: "superior-room",
-    name: "Superior Room",
-    price: 3499,
-    image: "https://i.imgur.com/DvpvklR.png",
-    tourImage: "https://pannellum.org/images/bma-0.jpg",
-    description: "Premium room ideal for business travelers."
+    name: "Executive Suite",
+    type: "Premium Luxury",
+    description: "Top-tier suite with lounge area, balcony, and exclusive services.",
+    price: 5500,
+    slug: "executive-suite",
+    images: [img1, img2, img3]
   }
-]
+];
 
-export default rooms
+export default rooms;

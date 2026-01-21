@@ -5,7 +5,7 @@ import Footer from "./components/Footer"
 import Home from "./pages/Home"
 import Rooms from "./pages/Rooms"
 import RoomDetails from "./pages/RoomDetails"
-
+import CustomerReviews from "./components/CustomerReviews"
 export default function App() {
   return (
     <>
@@ -28,7 +28,7 @@ export default function App() {
         <Route path="/rooms" element={<Rooms />} />
         <Route path="/rooms/:slug" element={<RoomDetails />} />
       </Routes>
-
+      <CustomerReviews />
       <Footer />
     </>
   )

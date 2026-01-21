@@ -63,7 +63,7 @@ export default function Footer() {
         {/* Footer Bottom */}
         <Row className="footer-bottom py-3 align-items-center">
           <Col xs={12} md={6}>
-            <p>Designed & Developed by <span className="gold-text">CodePrep Academy Team</span></p>
+            <p> 🩷 Designed & Developed by <span className="gold-text">CodePrep Academy Team</span></p>
           </Col>
           <Col xs={12} md={6} className="text-md-end">
             <p>©2025 Hotel Tilak. All Rights Reserved.</p>
